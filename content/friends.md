@@ -33,8 +33,11 @@ url = "https://megakite.icu/"
 github = "megakite"
 
 [[friends]]
-name = "GNAQ"
-description = "GNAQ 灰海豹,咖啡"
+name = "Blog of GNAQ"
+description = """
+GNAQ 斑海豹
+咖啡
+"""
 url = "https://blog.gnaq.top/about/"
 github = "GNAQ"
 
