@@ -36,6 +36,7 @@ github = "megakite"
 name = "GNAQ"
 description = "GNAQ 灰海豹,咖啡"
 url = "https://blog.gnaq.top/about/"
+github = "GNAQ"
 
 [[friends]]
 name = "KillerAery"
