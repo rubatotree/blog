@@ -33,6 +33,11 @@ url = "https://megakite.icu/"
 github = "megakite"
 
 [[friends]]
+name = "GNAQ"
+description = "GNAQ 灰海豹,咖啡"
+url = "https://blog.gnaq.top/about/"
+
+[[friends]]
 name = "KillerAery"
 description = """
 Aery老师 USTC游戏开发头子（？
@@ -92,8 +97,8 @@ description = """
 Kokosa
 乱七八糟的个人站
 """
-url = "https://kokosa.icu"
-avatar = "https://kokosa.icu/main/about/kokosa-avatar.6lZ74eVt.avif"
+url = "https://kokosa.de/"
+avatar = "https://kokosa.de/main/about/kokosa-avatar.6lZ74eVt.avif"
 
 +++
 
